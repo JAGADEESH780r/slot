@@ -1,6 +1,7 @@
 # Ex03 Time Table
-## Date:
-
+## Date:26/11/2026
+## Name:JAGADEESH C
+## REF NO:26019137
 ## AIM
 To write a html webpage page to display your slot timetable.
 
