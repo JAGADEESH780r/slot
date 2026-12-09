@@ -120,7 +120,8 @@ Execute the program using runserver command.
 </html>
 
 ## OUTPUT
-        <img width="1920" height="1020" alt="Screenshot 2026-12-09 154831" src="https://github.com/user-attachments/assets/8fe253b8-8169-4e2b-a45f-d92bf4918ea0"/>
+<img width="1920" height="1020" alt="Screenshot 2026-12-09 155600" src="https://github.com/user-attachments/assets/376f152b-2ea4-4dd5-ab2f-2a7f5c51c542"/>
+
 <img width="1920" height="1020" alt="Screenshot 2026-12-09 155421" src="https://github.com/user-attachments/assets/ac0c65a6-4688-4843-badd-f5a27b3dfb4d" />
 
 
